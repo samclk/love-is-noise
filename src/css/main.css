@@ -7,6 +7,17 @@
   /* The 2027 tour flyer: near-black, and the cyan of its stage lights. */
   --color-ink: #03080c;
   --color-cyan: #78ebfa;
+
+  /* Slides a track of two identical halves left by one half, then loops. */
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
 }
 
 body {

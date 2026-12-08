@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Youtube from '@/components/Youtube'
 import { Grain } from '@/components/tour/Grain'
+import { Marquee } from '@/components/tour/Marquee'
 import { MerchList } from '@/components/tour/MerchList'
 import { ShowList } from '@/components/tour/ShowList'
 import { Wordmark } from '@/components/tour/Wordmark'
@@ -37,6 +38,8 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-linear-to-b from-ink/0 via-ink/40 to-ink/80" />
       </div>
+
+      <Marquee />
 
       <header className="relative px-4 pt-4 sm:px-8 sm:pt-6">
         <h1>
