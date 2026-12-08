@@ -50,7 +50,7 @@ export type MerchStore = { region: string; href?: string }
 
 /** A store without an href is shown as coming soon. */
 export const merchStores: MerchStore[] = [
-  { region: 'uk', href: 'https://shop.loveisnoise.world' },
+  { region: 'uk', href: 'https://loveisnoise.bigcartel.com/' },
   { region: 'us', href: 'https://loveisnoise-world.myshopify.com/' },
   {
     region: 'au',
