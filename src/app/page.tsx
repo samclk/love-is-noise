@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Youtube from '@/components/Youtube'
 import { Grain } from '@/components/tour/Grain'
 import { MerchList } from '@/components/tour/MerchList'
@@ -23,7 +24,21 @@ export default function Home() {
     >
       <Grain />
 
-      <header className="px-4 pt-4 sm:px-8 sm:pt-6">
+      {/* The flyer's live photo, pinned behind everything and darkened
+          further down so the dates and merch stay readable over it. */}
+      <div aria-hidden className="fixed inset-0">
+        <Image
+          src="/img/tour-2027-live.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_30%]"
+        />
+        <div className="absolute inset-0 bg-linear-to-b from-ink/0 via-ink/40 to-ink/80" />
+      </div>
+
+      <header className="relative px-4 pt-4 sm:px-8 sm:pt-6">
         <h1>
           <Wordmark />
         </h1>
@@ -39,7 +54,7 @@ export default function Home() {
         </p>
       </header>
 
-      <main>
+      <main className="relative">
         <section aria-label="Video" className="mt-6 sm:mt-8">
           <Youtube videoId={videoId} />
         </section>
