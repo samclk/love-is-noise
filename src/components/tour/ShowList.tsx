@@ -1,4 +1,5 @@
 import { finale, shows } from '@/lib/tour'
+import { Arrow } from './Arrow'
 import { wide } from './font'
 
 const label = (city: string, date: string) =>
@@ -29,9 +30,10 @@ export const ShowList = () => (
           </span>
           <span className="whitespace-nowrap text-base sm:text-2xl">
             {show.country}{' '}
-            <span aria-hidden className="opacity-60 group-hover:opacity-100">
-              ↗
-            </span>
+            <Arrow
+              direction="up-right"
+              className="opacity-60 group-hover:opacity-100"
+            />
           </span>
         </a>
       </li>
@@ -56,7 +58,7 @@ export const ShowList = () => (
               {finale.city}
             </span>
             <span className="mt-2 block text-xs uppercase tracking-[0.2em] opacity-70 sm:text-sm">
-              {finale.venue} ↗
+              {finale.venue} <Arrow direction="up-right" />
             </span>
           </span>
         </span>

@@ -1,4 +1,5 @@
 import { merchStores } from '@/lib/tour'
+import { Arrow } from './Arrow'
 import { Wordmark } from './Wordmark'
 
 /** One band per regional store; a store without a link shows as coming soon. */
@@ -9,7 +10,13 @@ export const MerchList = () => (
         <>
           <Wordmark text={region} className="w-12 sm:w-20" />
           <span className="text-lg lowercase sm:text-2xl">
-            {href ? 'shop →' : 'soon'}
+            {href ? (
+              <>
+                shop <Arrow direction="right" />
+              </>
+            ) : (
+              'soon'
+            )}
           </span>
         </>
       )
