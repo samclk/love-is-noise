@@ -5,7 +5,6 @@ import { Grain } from '@/components/tour/Grain'
 import { Marquee } from '@/components/tour/Marquee'
 import { MerchList } from '@/components/tour/MerchList'
 import { ShowList } from '@/components/tour/ShowList'
-import { Wordmark } from '@/components/tour/Wordmark'
 import { tourFont, wide } from '@/components/tour/font'
 import { videoId } from '@/lib/tour'
 
@@ -43,7 +42,15 @@ export default function Home() {
 
       <header className="relative px-4 pt-4 sm:px-8 sm:pt-6">
         <h1>
-          <Wordmark />
+          <Image
+            src="/img/love-is-noise-wordmark.png"
+            alt="love is noise"
+            width={885}
+            height={256}
+            priority
+            sizes="100vw"
+            className="h-auto w-full"
+          />
         </h1>
         <p className="mt-2 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-lg lowercase sm:text-2xl">
           <span>uk &amp; eu headline tour</span>
