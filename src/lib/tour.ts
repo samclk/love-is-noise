@@ -1,5 +1,9 @@
 // The 2027 UK & EU headline tour, from the tour's Show Details sheet.
 
+export const tourYear = 2027
+
+export const supportAct = 'Black Coast'
+
 export type Show = {
   /** Day and month as the flyer prints them, e.g. 19_03. */
   date: string

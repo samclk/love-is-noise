@@ -1,12 +1,20 @@
 import type { Metadata } from 'next'
 import '../css/main.css'
+import { bandDescription, bandName, siteUrl } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Love Is Noise',
-  description: 'smile.',
+  metadataBase: new URL(siteUrl),
+  title: { default: bandName, template: `%s | ${bandName}` },
+  description: bandDescription,
   openGraph: {
+    type: 'website',
+    siteName: bandName,
+    locale: 'en_GB',
+    title: bandName,
+    description: bandDescription,
     images: '/img/LIN2.webp'
   },
+  twitter: { card: 'summary_large_image' },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },

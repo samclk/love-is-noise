@@ -7,11 +7,22 @@ import { MerchList } from '@/components/tour/MerchList'
 import { ShowList } from '@/components/tour/ShowList'
 import { tourFont, wide } from '@/components/tour/font'
 import { videoId } from '@/lib/tour'
+import { jsonLd, tourStructuredData } from '@/lib/structuredData'
+
+const title = 'Love Is Noise | UK & EU Headline Tour 2027 Tickets'
+const description =
+  "Love Is Noise tour the UK and Europe in March and April 2027 with Black Coast. 14 dates from Bochum to London's Barfly. Get tickets and merch."
 
 export const metadata: Metadata = {
-  description:
-    'UK & EU headline tour, March and April 2027, with support from Black Coast.',
-  openGraph: { images: '/img/tour-2027-flyer.jpg' }
+  title: { absolute: title },
+  description,
+  alternates: { canonical: '/' },
+  openGraph: {
+    url: '/',
+    title,
+    description,
+    images: '/img/tour-2027-flyer.jpg'
+  }
 }
 
 // The 2027 UK & EU headline tour, in the style of its flyer. The door scene
@@ -22,6 +33,10 @@ export default function Home() {
       className={`${tourFont.variable} relative min-h-dvh bg-ink text-white`}
       style={{ fontFamily: 'var(--font-tour)' }}
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLd(tourStructuredData) }}
+      />
       <Grain />
 
       {/* The flyer's live photo, pinned behind everything and darkened
