@@ -1,3 +1,20 @@
+import type { Metadata } from 'next'
+
+const description =
+  'Be first to hear about new music, tour dates and merch drops from Love Is Noise.'
+
+export const metadata: Metadata = {
+  title: 'Join the mailing list',
+  description,
+  alternates: { canonical: '/sign-up' },
+  openGraph: {
+    url: '/sign-up',
+    title: 'Join the mailing list | Love Is Noise',
+    description,
+    images: '/img/LIN2.webp'
+  }
+}
+
 const SignUp = () => {
   return (
     <div className="grid h-screen w-full place-items-center">
